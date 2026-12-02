@@ -3,7 +3,7 @@ icon: pen-to-square
 date: 2026-10-03
 category:
   - Learning Records
-tag: 
+tag:
   - Notes
 ---
 
